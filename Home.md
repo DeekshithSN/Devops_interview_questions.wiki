@@ -166,4 +166,4 @@ Tools that will be covered in training
 
 I will try to give scenarios what I have faced in real time projects 
 
- Course Duration - 2 to 3 months
+ Course Duration - 1.5 to 2 months
