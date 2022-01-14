@@ -34,7 +34,8 @@
 - pod security policies 
 - pod disruption budgets
 - Ingress
-
+- All the objects discussed with practical examples 
+ 
 **Helm Charts**
 - What and why we need Helm charts 
 - Templates, Chart.yaml, Values.yaml
