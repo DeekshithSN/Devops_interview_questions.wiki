@@ -21,6 +21,7 @@ Tools that will be covered in training
 
 -	Linux Basic Command Utilities
 -	YUM Installation and apt-get 
+- Linux commands 
 
 **Shell Scripting**
 
