@@ -16,6 +16,7 @@ Tools that will be covered in training
 10.	Promethus 
 11.	Jfrog or nexus (basics)
 12.	Helm
+13.     AWS & Terraform 
 
 [**Linux Basics**](https://github.com/DeekshithSN/Unix_and_shell/wiki)
 
